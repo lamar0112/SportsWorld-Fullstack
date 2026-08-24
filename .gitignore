@@ -1,5 +1,9 @@
 # React .gitignore Template - Updated 2025
 
+# SQLite journal files (transient)
+*.db-shm
+*.db-wal
+
 # .NET generated folders
 bin/
 obj/
