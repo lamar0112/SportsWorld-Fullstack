@@ -1,6 +1,6 @@
-# Sports World — DS3103 Webutvikling-eksamen
+# Sports World (fullstack)
 
-Fullstack webapplikasjon laget som gruppeeksamen i emnet **DS3103 Webutvikling** ved Høyskolen Kristiania, høsten 2025. Gruppe 46.
+Fullstack webapplikasjon laget som gruppeprosjekt i emnet **DS3103 Webutvikling** ved Høyskolen Kristiania, høsten 2025.
 
 En administrasjonsløsning for en idrettsagentur: registrere og redigere utøvere og arenaer, laste opp bilder, og holde oversikt over økonomi (lån/finansiering) knyttet til utøverne, med et eget dashboard.
 
@@ -50,4 +50,4 @@ npm run dev
 
 ## Kontekst
 
-Eksamensbesvarelsen ble levert i gruppe. Denne repoen inneholder min kopi av gruppens felles kode.
+Prosjektet ble laget i gruppe. Dette repoet er min kopi av gruppens felles kode.
